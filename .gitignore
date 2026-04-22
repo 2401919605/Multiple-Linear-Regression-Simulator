@@ -1,0 +1,38 @@
+# 依赖目录
+node_modules/
+
+# 临时文件
+temp/
+
+# 结果文件
+results/
+
+# 用户数据
+userData/
+
+# 测试集
+测试集/
+
+# 日志文件
+*.log
+
+# 环境变量文件
+.env
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 构建文件
+build/
+dist/
+
+# 包文件
+*.zip
+*.tar.gz
